@@ -71,7 +71,7 @@ export default function RootLayout({
         name: "Udaipur Gateway",
         legalName: "Nothing Like Travel LLP",
         url: "https://ananta.udaipurgateway.com",
-        telephone: "+91-92790-22649",
+        telephone: "+91-62673-90465",
         email: "info@udaipurgateway.com",
         address: {
           "@type": "PostalAddress",

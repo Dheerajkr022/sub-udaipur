@@ -297,7 +297,7 @@ function PropertyCard({ acc }: { acc: (typeof accommodations)[number] }) {
             <ArrowRight className="w-3 h-3 text-[#D4AF67] group-hover/btn:translate-x-0.5 transition-transform" />
           </button>
           <a
-            href="tel:+919279022649"
+            href="tel:+916267390465"
             className="py-2.5 px-3 rounded-xs border border-[#B8934E] bg-[#FAF8F5] hover:bg-[#B8934E] text-[#8F6E2E] hover:text-white transition-colors flex items-center justify-center text-xs font-semibold"
             aria-label={`Call regarding ${acc.name}`}
           >

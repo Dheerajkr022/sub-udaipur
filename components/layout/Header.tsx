@@ -6,8 +6,8 @@ import { usePathname } from "next/navigation";
 import Image from "next/image";
 import { Phone, MessageCircle, Menu, X, ArrowUpRight, HelpCircle } from "lucide-react";
 
-const WHATSAPP_NUMBER = "919279022649";
-const PHONE_NUMBER = "+91 92790 22649";
+const WHATSAPP_NUMBER = "916267390465";
+const PHONE_NUMBER = "+91 62673 90465";
 
 const homeNavLinks = [
   { label: "About Hotel", href: "/#about" },

@@ -46,11 +46,11 @@ export function CtaBanner() {
 
             {/* Call Button */}
             <a
-              href="tel:+919279022649"
+              href="tel:+916267390465"
               className="px-7 py-3.5 sm:py-4 rounded-xs bg-white/10 hover:bg-white hover:text-[#0D2E24] border border-white/20 text-white font-medium text-xs sm:text-sm uppercase tracking-[0.15em] flex items-center justify-center gap-2.5 transition-all cursor-pointer group backdrop-blur-xs"
             >
               <Phone className="w-4 h-4 text-[#D4AF67] group-hover:text-[#0D2E24] animate-phone-ring" />
-              <span>Call +91 92790 22649</span>
+              <span>Call +91 62673 90465</span>
               <ArrowRight className="w-4 h-4 text-[#D4AF67] group-hover:text-[#0D2E24] group-hover:translate-x-1 transition-transform" />
             </a>
           </div>

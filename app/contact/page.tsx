@@ -38,8 +38,8 @@ export default function ContactPage() {
               </div>
               <div>
                 <h4 className="font-bold font-serif text-[#111827] text-base">Phone</h4>
-                <a href="tel:+919279022649" className="text-[#8F6E2E] hover:underline transition-colors block mt-1 font-semibold text-sm">
-                  +91 92790 22649
+                <a href="tel:+916267390465" className="text-[#8F6E2E] hover:underline transition-colors block mt-1 font-semibold text-sm">
+                  +91 62673 90465
                 </a>
               </div>
             </div>

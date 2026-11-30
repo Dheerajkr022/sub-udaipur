@@ -67,7 +67,7 @@ export default function Home() {
       {/* Mobile Quick Call Button */}
       <div className="lg:hidden fixed top-1/2 right-0 -translate-y-1/2 z-40 flex flex-col">
         <a
-          href={`tel:${"+91 92790 22649".replace(/\s+/g, "")}`}
+          href={`tel:${"+91 62673 90465".replace(/\s+/g, "")}`}
           className="flex flex-col bg-[#0D2E24] text-white shadow-lg rounded-l-xs overflow-hidden border border-[#B8934E]/60 border-r-0 hover:-translate-x-1 transition-all group"
           aria-label="Call Udaipur Gateway"
         >
@@ -85,7 +85,7 @@ export default function Home() {
 
       {/* Floating WhatsApp Widget */}
       <a
-        href="https://wa.me/919279022649?text=Hi!%20I%20have%20a%20question%20about%20the%20general%20property%20information%20for%20The%20Ananta%20Udaipur%20displayed%20on%20Udaipur%20Gateway."
+        href="https://wa.me/916267390465?text=Hi!%20I%20have%20a%20question%20about%20the%20general%20property%20information%20for%20The%20Ananta%20Udaipur%20displayed%20on%20Udaipur%20Gateway."
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-50 w-13 h-13 rounded-full bg-[#0D2E24] text-[#D4AF67] border border-[#B8934E]/60 flex items-center justify-center shadow-xl hover:scale-105 transition-all group"

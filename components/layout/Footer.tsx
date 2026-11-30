@@ -116,13 +116,13 @@ export function Footer() {
             </span>
             <div className="space-y-3.5 text-xs text-[#E8E2D8]/80">
               <a
-                href="tel:+919279022649"
+                href="tel:+916267390465"
                 className="flex items-center gap-2.5 hover:text-[#D4AF67] transition-colors"
               >
                 <div className="w-7 h-7 rounded-xs bg-[#0D2E24] border border-[#185241] flex items-center justify-center text-[#D4AF67] shrink-0">
                   <Phone className="w-3.5 h-3.5 animate-phone-ring" />
                 </div>
-                <span>+91 92790 22649</span>
+                <span>+91 62673 90465</span>
               </a>
 
               <a
