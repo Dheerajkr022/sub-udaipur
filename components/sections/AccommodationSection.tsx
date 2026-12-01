@@ -229,11 +229,10 @@ function PropertyCard({ acc }: { acc: (typeof accommodations)[number] }) {
       {/* Card Content */}
       <div className="p-4 sm:p-5 flex flex-col flex-1 justify-between">
         <div>
-          <div className="flex items-baseline justify-between mb-1.5">
+          <div className="mb-1.5">
             <span className="text-[10px] font-mono text-[#71717A] uppercase tracking-wider">
               {acc.floor}
             </span>
-            <span className="text-xs text-[#8F6E2E] font-medium font-mono">{acc.guests}</span>
           </div>
 
           <h3 className="font-serif text-lg sm:text-xl font-bold text-[#111827] group-hover:text-[#B8934E] transition-colors leading-snug">
@@ -315,14 +314,14 @@ export function AccommodationSection() {
           <div className="flex items-center gap-2.5 mb-2.5">
             <span className="w-6 h-[1px] bg-[#B8934E]" />
             <span className="text-[11px] font-mono font-semibold tracking-[0.2em] text-[#B8934E] uppercase">
-              ACCOMMODATION OVERVIEW
+              EXPLORE & DISCOVER
             </span>
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-[#111827] tracking-tight">
-            Residences, <span className="text-[#B8934E] italic font-serif font-normal">Cottages & Villas</span>
+            Accommodation <span className="text-[#B8934E] italic font-serif font-normal">Options</span>
           </h2>
-          <p className="text-sm sm:text-base text-[#52525B] leading-relaxed mt-2.5 max-w-2xl font-light">
-            Explore verified room categories at The Ananta Udaipur, from hillside timber chalets to expansive private pool estates.
+          <p className="text-sm sm:text-base text-[#52525B] leading-relaxed mt-2.5 max-w-xl font-light">
+            Explore a range of exquisite stay options designed for comfort, privacy and a luxurious hill-stay experience.
           </p>
         </div>
 
