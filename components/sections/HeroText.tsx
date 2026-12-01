@@ -55,7 +55,7 @@ export function HeroText() {
         <h1 className="text-3xl sm:text-5xl lg:text-6xl xl:text-7xl font-serif text-[#111827] tracking-tight leading-[1.08]">
           The Ananta, <span className="text-[#B8934E] italic font-serif font-normal">Udaipur</span>
         </h1>
-        <div className="lg:text-right lg:max-w-xs">
+        <div className="hidden lg:block lg:text-right lg:max-w-xs">
           <p className="text-xs sm:text-sm uppercase tracking-[0.2em] text-[#71717A] font-medium">
             Independent Property Information
           </p>

@@ -278,7 +278,7 @@ function PropertyCard({ acc }: { acc: (typeof accommodations)[number] }) {
             href="tel:+916267390465"
             className="flex-1 py-2.5 px-3 rounded-xs bg-[#0D2E24] hover:bg-[#185241] text-white text-xs font-semibold uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-1.5 cursor-pointer shadow-xs group/btn"
           >
-            <span>Ask a Question</span>
+            <span>Request Stay Details</span>
             <ArrowRight className="w-3 h-3 text-[#D4AF67] group-hover/btn:translate-x-0.5 transition-transform" />
           </a>
           <a
@@ -351,8 +351,8 @@ export function AccommodationSection() {
         </div>
       </div>
 
-      {/* Information Notice Bar */}
-      <div className="bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-3.5 sm:p-4 mb-8 text-xs text-[#52525B] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+      {/* Information Notice Bar (Desktop only) */}
+      <div className="hidden lg:flex bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-3.5 sm:p-4 mb-8 text-xs text-[#52525B] flex-col sm:flex-row sm:items-center justify-between gap-2">
         <div className="flex items-start sm:items-center gap-2">
           <Info className="w-4 h-4 text-[#B8934E] shrink-0 mt-0.5 sm:mt-0" />
           <span>
