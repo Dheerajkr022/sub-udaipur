@@ -2,7 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { EnquiryForm } from "@/components/forms/EnquiryForm";
+import { GeneralQuestionForm } from "@/components/forms/GeneralQuestionForm";
 import { ExternalLink } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -77,7 +77,7 @@ export default function AboutPage() {
           <h3 className="text-xl font-bold font-serif text-[#111827] mb-6 text-center">
             Ask Udaipur Gateway a General Question
           </h3>
-          <EnquiryForm sourcePage="/about" />
+          <GeneralQuestionForm sourcePage="/about" />
         </div>
       </div>
     </div>

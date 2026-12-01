@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { ChevronLeft, ChevronRight, Utensils, Sparkles, Clock, Wine, Info, ExternalLink } from "lucide-react";
+import { ChevronLeft, ChevronRight, Utensils, Clock } from "lucide-react";
 
 const allOutlets = [
   {
@@ -95,14 +95,6 @@ export function DiningSection() {
         </div>
       </div>
 
-      {/* Dining Notice Box */}
-      <div className="bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-4 sm:p-5 mb-8 text-xs sm:text-sm text-[#4B5563] leading-relaxed flex items-start gap-3">
-        <Info className="w-4 h-4 text-[#B8934E] shrink-0 mt-0.5" />
-        <p className="m-0">
-          The property&apos;s dining outlets and food and beverage services may change. Names, operating hours, menus, access and charges should be confirmed directly with The Ananta Udaipur before visiting.
-        </p>
-      </div>
-
       {/* Cards Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
         {displayedOutlets.map((outlet, idx) => (
@@ -151,6 +143,14 @@ export function DiningSection() {
             </div>
           </div>
         ))}
+      </div>
+
+      {/* Footnote Disclaimer */}
+      <div className="flex items-center justify-center gap-2 mt-6 text-[12px] text-[#6B7280] text-center">
+        <span className="w-4 h-4 rounded-full bg-[#B8934E] text-white flex items-center justify-center text-[10px] font-bold shrink-0">
+          i
+        </span>
+        <span>Dining information is for reference only. Timings, availability and charges may vary.</span>
       </div>
     </section>
   );

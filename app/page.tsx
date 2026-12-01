@@ -5,6 +5,7 @@ import { Phone, MessageCircle } from "lucide-react";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { HeroText, IndependenceGuideNotice } from "@/components/sections/HeroText";
 import { EnquiryForm } from "@/components/forms/EnquiryForm";
+import { GeneralQuestionForm } from "@/components/forms/GeneralQuestionForm";
 import { QuickFacts } from "@/components/sections/QuickFacts";
 import { AboutSection } from "@/components/sections/AboutSection";
 import { AccommodationSection } from "@/components/sections/AccommodationSection";
@@ -59,6 +60,12 @@ export default function Home() {
           <FaqSection />
           <AboutSection />
           <LocationSection />
+
+          {/* General Information Question Form (placed below Nearby / Location section) */}
+          <div className="mb-20 sm:mb-28 max-w-2xl mx-auto" id="general-enquiry">
+            <GeneralQuestionForm />
+          </div>
+
           <RoleSection />
           <CtaBanner />
 
