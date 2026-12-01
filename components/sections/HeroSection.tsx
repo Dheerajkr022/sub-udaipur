@@ -6,7 +6,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Sparkles,
-  ExternalLink,
   HelpCircle,
 } from "lucide-react";
 
@@ -189,20 +188,11 @@ export function HeroSection() {
         </div>
         <div className="flex items-center gap-3 w-full sm:w-auto">
           <a
-            href="#enquiry"
+            href="tel:+916267390465"
             className="flex-1 sm:flex-initial px-4 py-2 bg-[#0D2E24] hover:bg-[#185241] text-white text-xs font-semibold uppercase tracking-wider rounded-xs text-center transition-colors flex items-center justify-center gap-1.5"
           >
             <HelpCircle className="w-3.5 h-3.5 text-[#D4AF67]" />
             <span>Ask a Question</span>
-          </a>
-          <a
-            href="https://www.anantahotels.com/ananta-hotels-udaipur/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex-1 sm:flex-initial px-4 py-2 border border-[#B8934E] text-[#8F6E2E] hover:bg-[#FAF8F5] text-xs font-semibold uppercase tracking-wider rounded-xs text-center transition-colors flex items-center justify-center gap-1.5"
-          >
-            <span>Official Hotel Site</span>
-            <ExternalLink className="w-3 h-3" />
           </a>
         </div>
       </div>

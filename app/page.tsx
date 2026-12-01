@@ -3,7 +3,7 @@
 import React from "react";
 import { Phone, MessageCircle } from "lucide-react";
 import { HeroSection } from "@/components/sections/HeroSection";
-import { HeroText } from "@/components/sections/HeroText";
+import { HeroText, IndependenceGuideNotice } from "@/components/sections/HeroText";
 import { EnquiryForm } from "@/components/forms/EnquiryForm";
 import { QuickFacts } from "@/components/sections/QuickFacts";
 import { AboutSection } from "@/components/sections/AboutSection";
@@ -61,6 +61,11 @@ export default function Home() {
           <LocationSection />
           <RoleSection />
           <CtaBanner />
+
+          {/* Mobile Independence Notice Block (shifted to bottom on mobile only) */}
+          <div className="block lg:hidden mb-10">
+            <IndependenceGuideNotice />
+          </div>
         </div>
       </main>
 
@@ -75,7 +80,7 @@ export default function Home() {
             className="flex items-center justify-center py-3.5 px-2 bg-[#0D2E24] text-[#D4AF67] font-mono font-bold text-[11px] tracking-[0.2em] uppercase"
             style={{ writingMode: "vertical-rl", transform: "rotate(180deg)" }}
           >
-            CALL UDAIPUR GATEWAY
+            CALL NOW
           </div>
           <div className="flex justify-center py-2 px-1.5 bg-[#B8934E] text-white">
             <Phone className="h-3.5 w-3.5 animate-phone-ring" />
