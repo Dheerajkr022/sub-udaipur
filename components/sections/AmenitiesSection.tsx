@@ -2,7 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
-import { BedDouble, Utensils, Flower2, Dumbbell, Mountain, Smile } from "lucide-react";
+import { BedDouble, Utensils, Flower2, Dumbbell, Mountain, Smile, Info } from "lucide-react";
 
 function SwimmerIcon({ className = "w-5 h-5" }: { className?: string }) {
   return (
@@ -105,6 +105,14 @@ export function AmenitiesSection() {
         </a>
       </div>
 
+      {/* Facilities Information Notice Box */}
+      <div className="bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-4 sm:p-5 mb-8 text-xs sm:text-sm text-[#4B5563] leading-relaxed flex items-start gap-3">
+        <Info className="w-4 h-4 text-[#B8934E] shrink-0 mt-0.5" />
+        <p className="m-0">
+          The facilities shown are based on publicly available property information and are provided for general reference. Access, operating hours, availability, eligibility and additional charges may change. Please confirm current details directly with The Ananta Udaipur.
+        </p>
+      </div>
+
       {/* Grid of 8 Amenity Dossier Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
         {amenitiesList.map((item, idx) => {
@@ -147,11 +155,6 @@ export function AmenitiesSection() {
             </div>
           );
         })}
-      </div>
-
-      {/* Footnote */}
-      <div className="mt-8 pt-4 border-t border-[#E8E2D8] text-[12px] sm:text-[13px] text-[#6B7280] text-center">
-        * Amenities shown are for reference only. Availability, access, timings and inclusions may vary.
       </div>
     </section>
   );

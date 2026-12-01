@@ -1,7 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { GeneralQuestionForm } from "@/components/forms/GeneralQuestionForm";
+import { EnquiryForm } from "@/components/forms/EnquiryForm";
 import { Phone, Mail, MapPin } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -85,7 +85,7 @@ export default function ContactPage() {
           <h3 className="text-xl font-bold font-serif text-[#111827] mb-6 text-center">
             Ask a Question
           </h3>
-          <GeneralQuestionForm sourcePage="/contact" />
+          <EnquiryForm sourcePage="/contact" />
         </div>
       </div>
     </div>

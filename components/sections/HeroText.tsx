@@ -1,43 +1,7 @@
 "use client";
 
 import React from "react";
-import { BedDouble, Utensils, Mountain, Flower2, ExternalLink } from "lucide-react";
-
-function BinocularsIcon({ className = "w-5 h-5" }: { className?: string }) {
-  return (
-    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M10 10h4" />
-      <path d="M19 7V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3" />
-      <path d="M8 7V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v3" />
-      <circle cx="6" cy="14" r="4" />
-      <circle cx="18" cy="14" r="4" />
-    </svg>
-  );
-}
-
-export function IndependenceGuideNotice() {
-  return (
-    <div className="bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-4 sm:p-5 text-xs sm:text-sm text-[#4B5563] leading-relaxed">
-      <div className="font-serif font-bold text-sm sm:text-base text-[#111827] mb-1.5">
-        Independent Property Information Guide
-      </div>
-      <p className="mb-2">
-        This page is published by Udaipur Gateway, operated by Nothing Like Travel LLP. We are an independent information website and are not owned, operated, sponsored, authorised or endorsed by The Ananta Udaipur or its owner/operator. We do not check live room availability, provide live rates, take bookings, confirm reservations or collect accommodation payments. For current availability, rates, reservations, cancellations and official property services, contact The Ananta Udaipur directly through its official website or contact channels.
-      </p>
-      <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[#E8E2D8]/80 text-[11px] text-[#71717A]">
-        <span>Property names and trademarks belong to their respective owners.</span>
-        <a
-          href="https://www.anantahotels.com/ananta-hotels-udaipur/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-[#8F6E2E] hover:text-[#0D2E24] font-medium underline inline-flex items-center gap-1"
-        >
-          Visit The Ananta Udaipur official website <ExternalLink className="w-3 h-3" />
-        </a>
-      </div>
-    </div>
-  );
-}
+import { BedDouble, Utensils, Mountain, Compass, ExternalLink } from "lucide-react";
 
 export function HeroText() {
   return (
@@ -55,7 +19,7 @@ export function HeroText() {
         <h1 className="text-3xl sm:text-5xl lg:text-6xl xl:text-7xl font-serif text-[#111827] tracking-tight leading-[1.08]">
           The Ananta, <span className="text-[#B8934E] italic font-serif font-normal">Udaipur</span>
         </h1>
-        <div className="hidden lg:block lg:text-right lg:max-w-xs">
+        <div className="lg:text-right lg:max-w-xs">
           <p className="text-xs sm:text-sm uppercase tracking-[0.2em] text-[#71717A] font-medium">
             Independent Property Information
           </p>
@@ -65,54 +29,104 @@ export function HeroText() {
         </div>
       </div>
 
-      {/* Hero Independence Notice Block (Desktop only; shown at bottom on mobile) */}
-      <div className="hidden lg:block mb-6">
-        <IndependenceGuideNotice />
+      {/* Hero Independence Notice Block */}
+      <div className="bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-4 sm:p-5 mb-6 text-xs sm:text-sm text-[#4B5563] leading-relaxed">
+        <div className="font-serif font-bold text-sm sm:text-base text-[#111827] mb-1.5">
+          Independent Property Information Guide
+        </div>
+        <p className="mb-2">
+          This page is published by Udaipur Gateway, operated by Nothing Like Travel LLP. We are an independent information website and are not owned, operated, sponsored, authorised or endorsed by The Ananta Udaipur or its owner/operator. We do not check live room availability, provide live rates, take bookings, confirm reservations or collect accommodation payments. For current availability, rates, reservations, cancellations and official property services, contact The Ananta Udaipur directly through its official website or contact channels.
+        </p>
+        <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[#E8E2D8]/80 text-[11px] text-[#71717A]">
+          <span>Property names and trademarks belong to their respective owners.</span>
+          <a
+            href="https://www.anantahotels.com/ananta-hotels-udaipur/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#8F6E2E] hover:text-[#0D2E24] font-medium underline inline-flex items-center gap-1"
+          >
+            Visit The Ananta Udaipur official website <ExternalLink className="w-3 h-3" />
+          </a>
+        </div>
       </div>
 
-      {/* Sub-headline & Info Summary */}
-      <p className="text-[15px] sm:text-lg text-[#1F2937] font-semibold tracking-wide mb-1.5">
-        Info & stay details
-      </p>
-      <p className="text-[13px] sm:text-[15px] text-[#4B5563] max-w-2xl leading-relaxed mb-5">
-        Check stay options, dining experiences and nearby attractions.
+      {/* Narrative Subtitle Description */}
+      <p className="text-sm sm:text-base md:text-lg text-[#52525B] max-w-3xl leading-relaxed mb-8 font-light">
+        Review independent information about accommodation categories, facilities, dining and nearby attractions at The Ananta Udaipur, situated against the scenic backdrop of the Aravalli range.
       </p>
 
-      {/* 5 Quick Category Navigation Icons */}
-      <div className="grid grid-cols-5 gap-1.5 sm:gap-4 pt-4 pb-2 border-t border-[#E8E2D8] max-w-2xl text-center">
-        <a href="#rooms" className="flex flex-col items-center group cursor-pointer transition-transform hover:-translate-y-0.5">
-          <BedDouble className="w-5 h-5 text-[#C5A059] mb-1.5 group-hover:scale-110 transition-transform" />
-          <span className="text-[11px] sm:text-[12px] font-semibold text-[#1F2937] group-hover:text-[#C5A059] transition-colors leading-tight">
-            Stay Options
-          </span>
+      {/* Architectural Category Index */}
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3 pt-6 border-t border-[#E8E2D8]">
+        <a
+          href="#rooms"
+          className="group p-3 sm:p-4 rounded-sm bg-white/70 hover:bg-white border border-[#E8E2D8] hover:border-[#B8934E]/60 transition-all duration-300 shadow-xs flex flex-col justify-between"
+        >
+          <div className="flex items-center justify-between mb-2">
+            <span className="text-[10px] font-mono text-[#B8934E]">01</span>
+            <BedDouble className="w-4 h-4 text-[#71717A] group-hover:text-[#B8934E] transition-colors" />
+          </div>
+          <div>
+            <span className="text-xs sm:text-[13px] font-serif font-semibold text-[#18181B] group-hover:text-[#B8934E] transition-colors block">
+              Room Categories
+            </span>
+            <span className="text-[10px] text-[#71717A] tracking-wide block mt-0.5">
+              Cottages, Suites & Villas
+            </span>
+          </div>
         </a>
 
-        <a href="#dining" className="flex flex-col items-center group cursor-pointer transition-transform hover:-translate-y-0.5">
-          <Utensils className="w-5 h-5 text-[#C5A059] mb-1.5 group-hover:scale-110 transition-transform" />
-          <span className="text-[11px] sm:text-[12px] font-semibold text-[#1F2937] group-hover:text-[#C5A059] transition-colors leading-tight">
-            Dining
-          </span>
+        <a
+          href="#amenities"
+          className="group p-3 sm:p-4 rounded-sm bg-white/70 hover:bg-white border border-[#E8E2D8] hover:border-[#B8934E]/60 transition-all duration-300 shadow-xs flex flex-col justify-between"
+        >
+          <div className="flex items-center justify-between mb-2">
+            <span className="text-[10px] font-mono text-[#B8934E]">02</span>
+            <Mountain className="w-4 h-4 text-[#71717A] group-hover:text-[#B8934E] transition-colors" />
+          </div>
+          <div>
+            <span className="text-xs sm:text-[13px] font-serif font-semibold text-[#18181B] group-hover:text-[#B8934E] transition-colors block">
+              Property Facilities
+            </span>
+            <span className="text-[10px] text-[#71717A] tracking-wide block mt-0.5">
+              Pool, Spa & Lawns
+            </span>
+          </div>
         </a>
 
-        <a href="#things-to-do" className="flex flex-col items-center group cursor-pointer transition-transform hover:-translate-y-0.5">
-          <Mountain className="w-5 h-5 text-[#C5A059] mb-1.5 group-hover:scale-110 transition-transform" />
-          <span className="text-[11px] sm:text-[12px] font-semibold text-[#1F2937] group-hover:text-[#C5A059] transition-colors leading-tight">
-            Experiences
-          </span>
+        <a
+          href="#dining"
+          className="group p-3 sm:p-4 rounded-sm bg-white/70 hover:bg-white border border-[#E8E2D8] hover:border-[#B8934E]/60 transition-all duration-300 shadow-xs flex flex-col justify-between"
+        >
+          <div className="flex items-center justify-between mb-2">
+            <span className="text-[10px] font-mono text-[#B8934E]">03</span>
+            <Utensils className="w-4 h-4 text-[#71717A] group-hover:text-[#B8934E] transition-colors" />
+          </div>
+          <div>
+            <span className="text-xs sm:text-[13px] font-serif font-semibold text-[#18181B] group-hover:text-[#B8934E] transition-colors block">
+              Dining Information
+            </span>
+            <span className="text-[10px] text-[#71717A] tracking-wide block mt-0.5">
+              Restaurants & Bars
+            </span>
+          </div>
         </a>
 
-        <a href="#location" className="flex flex-col items-center group cursor-pointer transition-transform hover:-translate-y-0.5">
-          <BinocularsIcon className="w-5 h-5 text-[#C5A059] mb-1.5 group-hover:scale-110 transition-transform" />
-          <span className="text-[11px] sm:text-[12px] font-semibold text-[#1F2937] group-hover:text-[#C5A059] transition-colors leading-tight">
-            Nearby
-          </span>
-        </a>
-
-        <a href="#amenities" className="flex flex-col items-center group cursor-pointer transition-transform hover:-translate-y-0.5">
-          <Flower2 className="w-5 h-5 text-[#C5A059] mb-1.5 group-hover:scale-110 transition-transform" />
-          <span className="text-[11px] sm:text-[12px] font-semibold text-[#1F2937] group-hover:text-[#C5A059] transition-colors leading-tight">
-            Amenities
-          </span>
+        <a
+          href="#location"
+          className="group p-3 sm:p-4 rounded-sm bg-white/70 hover:bg-white border border-[#E8E2D8] hover:border-[#B8934E]/60 transition-all duration-300 shadow-xs flex flex-col justify-between"
+        >
+          <div className="flex items-center justify-between mb-2">
+            <span className="text-[10px] font-mono text-[#B8934E]">04</span>
+            <Compass className="w-4 h-4 text-[#71717A] group-hover:text-[#B8934E] transition-colors" />
+          </div>
+          <div>
+            <span className="text-xs sm:text-[13px] font-serif font-semibold text-[#18181B] group-hover:text-[#B8934E] transition-colors block">
+              Location & Nearby
+            </span>
+            <span className="text-[10px] text-[#71717A] tracking-wide block mt-0.5">
+              Attractions & Map
+            </span>
+          </div>
         </a>
       </div>
     </div>

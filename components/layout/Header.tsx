@@ -135,7 +135,7 @@ export function Header() {
             </a>
 
             <a
-              href={`tel:${PHONE_NUMBER.replace(/\s+/g, "")}`}
+              href="#enquiry"
               className="px-5 py-2.5 rounded-xs bg-[#0D2E24] hover:bg-[#185241] text-white text-xs font-semibold uppercase tracking-[0.15em] transition-all duration-300 shadow-xs flex items-center gap-2 group"
             >
               <span>Ask a Question</span>
@@ -189,7 +189,7 @@ export function Header() {
               </a>
 
               <a
-                href={`tel:${PHONE_NUMBER.replace(/\s+/g, "")}`}
+                href="#enquiry"
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="w-full py-2.5 rounded-xs bg-[#0D2E24] text-white text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2"
               >
