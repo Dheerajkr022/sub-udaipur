@@ -48,83 +48,32 @@ export function HeroText() {
       </div>
 
       {/* Narrative Subtitle Description */}
-      <p className="text-sm sm:text-base md:text-lg text-[#52525B] max-w-3xl leading-relaxed mb-8 font-light">
+      <p className="text-sm sm:text-base md:text-lg text-[#52525B] max-w-3xl leading-relaxed mb-4 sm:mb-5 font-light">
         Independent guide to rooms, facilities, dining and nearby attractions.
       </p>
 
-      {/* Architectural Category Index */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3 pt-6 border-t border-[#E8E2D8]">
-        <a
-          href="#rooms"
-          className="group p-3 sm:p-4 rounded-sm bg-white/70 hover:bg-white border border-[#E8E2D8] hover:border-[#B8934E]/60 transition-all duration-300 shadow-xs flex flex-col justify-between"
-        >
-          <div className="flex items-center justify-between mb-2">
-            <span className="text-[10px] font-mono text-[#B8934E]">01</span>
-            <BedDouble className="w-4 h-4 text-[#71717A] group-hover:text-[#B8934E] transition-colors" />
-          </div>
-          <div>
-            <span className="text-xs sm:text-[13px] font-serif font-semibold text-[#18181B] group-hover:text-[#B8934E] transition-colors block">
-              Room Categories
-            </span>
-            <span className="text-[10px] text-[#71717A] tracking-wide block mt-0.5">
-              Cottages, Suites & Villas
-            </span>
-          </div>
-        </a>
-
-        <a
-          href="#amenities"
-          className="group p-3 sm:p-4 rounded-sm bg-white/70 hover:bg-white border border-[#E8E2D8] hover:border-[#B8934E]/60 transition-all duration-300 shadow-xs flex flex-col justify-between"
-        >
-          <div className="flex items-center justify-between mb-2">
-            <span className="text-[10px] font-mono text-[#B8934E]">02</span>
-            <Mountain className="w-4 h-4 text-[#71717A] group-hover:text-[#B8934E] transition-colors" />
-          </div>
-          <div>
-            <span className="text-xs sm:text-[13px] font-serif font-semibold text-[#18181B] group-hover:text-[#B8934E] transition-colors block">
-              Property Facilities
-            </span>
-            <span className="text-[10px] text-[#71717A] tracking-wide block mt-0.5">
-              Pool, Spa & Lawns
-            </span>
-          </div>
-        </a>
-
-        <a
-          href="#dining"
-          className="group p-3 sm:p-4 rounded-sm bg-white/70 hover:bg-white border border-[#E8E2D8] hover:border-[#B8934E]/60 transition-all duration-300 shadow-xs flex flex-col justify-between"
-        >
-          <div className="flex items-center justify-between mb-2">
-            <span className="text-[10px] font-mono text-[#B8934E]">03</span>
-            <Utensils className="w-4 h-4 text-[#71717A] group-hover:text-[#B8934E] transition-colors" />
-          </div>
-          <div>
-            <span className="text-xs sm:text-[13px] font-serif font-semibold text-[#18181B] group-hover:text-[#B8934E] transition-colors block">
-              Dining Information
-            </span>
-            <span className="text-[10px] text-[#71717A] tracking-wide block mt-0.5">
-              Restaurants & Bars
-            </span>
-          </div>
-        </a>
-
-        <a
-          href="#location"
-          className="group p-3 sm:p-4 rounded-sm bg-white/70 hover:bg-white border border-[#E8E2D8] hover:border-[#B8934E]/60 transition-all duration-300 shadow-xs flex flex-col justify-between"
-        >
-          <div className="flex items-center justify-between mb-2">
-            <span className="text-[10px] font-mono text-[#B8934E]">04</span>
-            <Compass className="w-4 h-4 text-[#71717A] group-hover:text-[#B8934E] transition-colors" />
-          </div>
-          <div>
-            <span className="text-xs sm:text-[13px] font-serif font-semibold text-[#18181B] group-hover:text-[#B8934E] transition-colors block">
-              Location & Nearby
-            </span>
-            <span className="text-[10px] text-[#71717A] tracking-wide block mt-0.5">
-              Attractions & Map
-            </span>
-          </div>
-        </a>
+      {/* Compact Single-Line Category Index */}
+      <div className="grid grid-cols-4 gap-1.5 sm:gap-3 pt-4 border-t border-[#E8E2D8]">
+        {[
+          { href: "#rooms", label: "Rooms", icon: BedDouble },
+          { href: "#amenities", label: "Facilities", icon: Mountain },
+          { href: "#dining", label: "Dining", icon: Utensils },
+          { href: "#location", label: "Location", icon: Compass },
+        ].map((item) => {
+          const Icon = item.icon;
+          return (
+            <a
+              key={item.href}
+              href={item.href}
+              className="group px-1.5 sm:px-3.5 py-2 sm:py-2.5 rounded-sm bg-white/80 hover:bg-white border border-[#E8E2D8] hover:border-[#B8934E]/60 transition-all duration-200 shadow-xs flex items-center justify-center gap-1 sm:gap-2"
+            >
+              <Icon className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#B8934E] shrink-0" />
+              <span className="text-[11px] sm:text-xs font-serif font-semibold text-[#18181B] group-hover:text-[#B8934E] transition-colors truncate">
+                {item.label}
+              </span>
+            </a>
+          );
+        })}
       </div>
     </div>
   );
