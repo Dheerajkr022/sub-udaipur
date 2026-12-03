@@ -68,17 +68,23 @@ export default function Home() {
       <div className="lg:hidden fixed top-1/2 right-0 -translate-y-1/2 z-40 flex flex-col">
         <a
           href={`tel:${"+91 62673 90465".replace(/\s+/g, "")}`}
-          className="flex flex-col bg-[#0D2E24] text-white shadow-lg rounded-l-xs overflow-hidden border border-[#B8934E]/60 border-r-0 hover:-translate-x-1 transition-all group"
+          className="relative flex flex-col bg-gradient-to-b from-[#E0BC75] via-[#C59B4B] to-[#9E7830] text-[#071B15] shadow-[0_8px_24px_rgba(184,147,78,0.5)] rounded-l-lg overflow-hidden border border-[#F5E1A4]/80 border-r-0 hover:-translate-x-1 active:scale-95 transition-all duration-300 group"
           aria-label="Call Udaipur Gateway"
         >
+          <div className="flex justify-center pt-2 pb-0.5">
+            <span className="relative flex h-2 w-2">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#0D2E24] opacity-75" />
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-[#0D2E24]" />
+            </span>
+          </div>
           <div
-            className="flex items-center justify-center py-3.5 px-2 bg-[#0D2E24] text-[#D4AF67] font-mono font-bold text-[11px] tracking-[0.2em] uppercase"
+            className="flex items-center justify-center py-2.5 px-2 text-[#071B15] font-mono font-extrabold text-[11px] tracking-[0.22em] uppercase"
             style={{ writingMode: "vertical-rl", transform: "rotate(180deg)" }}
           >
             CALL NOW
           </div>
-          <div className="flex justify-center py-2 px-1.5 bg-[#B8934E] text-white">
-            <Phone className="h-3.5 w-3.5 animate-phone-ring" />
+          <div className="flex justify-center py-2.5 px-2 bg-[#0D2E24] text-[#E0BC75] border-t border-[#F5E1A4]/30">
+            <Phone className="h-4 w-4 animate-phone-ring" />
           </div>
         </a>
       </div>
