@@ -75,13 +75,6 @@ export function Header() {
         </div>
       </div>
 
-      {/* Top Announcement Strip (Mobile) */}
-      <div className="md:hidden bg-[#FAF8F5] border-b border-[#E8E2D8] py-1.5 px-3 flex justify-center text-center">
-        <span className="text-[10px] sm:text-[11px] font-medium text-[#8F6E2E] tracking-tight leading-snug">
-          INDEPENDENT PROPERTY INFORMATION &nbsp;|&nbsp; GENERAL ENQUIRIES ONLY &nbsp;|&nbsp; NO BOOKINGS OR PAYMENTS ON THIS WEBSITE
-        </span>
-      </div>
-
       {/* Main Brand & Contact Bar */}
       <header className="bg-white border-b border-[#E8E2D8] relative z-50">
         <div className="container mx-auto px-4 lg:px-8 py-3.5 lg:py-4 flex items-center justify-between">

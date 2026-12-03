@@ -46,18 +46,18 @@ export default function Home() {
         {/* Accommodations Showcase */}
         <div className="w-full">
           <AccommodationSection />
-
-          {/* Mobile & Tablet In-flow Enquiry Form */}
-          <div className="block lg:hidden mb-16 mt-8" id="enquiry">
-            <EnquiryForm />
-          </div>
-
           <AmenitiesSection />
           <DiningSection />
           <ExperiencesSection />
           <EnquiryProcess />
           <FaqSection />
           <AboutSection />
+
+          {/* Mobile & Tablet In-flow Enquiry Form */}
+          <div className="block lg:hidden mb-16 mt-8" id="enquiry">
+            <EnquiryForm />
+          </div>
+
           <LocationSection />
           <RoleSection />
           <CtaBanner />

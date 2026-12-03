@@ -35,9 +35,9 @@ export function QuickFacts() {
           return (
             <div
               key={idx}
-              className="p-4 sm:p-5 flex flex-col justify-between bg-white border border-[#E8E2D8] hover:border-[#B8934E]/60 rounded-xs shadow-xs hover:shadow-sm transition-all duration-300 group min-h-[120px]"
+              className="p-3 sm:p-4 flex flex-col bg-white border border-[#E8E2D8] hover:border-[#B8934E]/60 rounded-xs shadow-xs hover:shadow-sm transition-all duration-300 group"
             >
-              <div className="flex items-center justify-between mb-3">
+              <div className="flex items-center justify-between mb-1.5">
                 <span className="text-[10px] font-mono text-[#71717A] tracking-wider uppercase group-hover:text-[#B8934E] transition-colors">
                   {fact.label}
                 </span>

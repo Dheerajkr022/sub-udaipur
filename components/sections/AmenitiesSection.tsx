@@ -105,14 +105,6 @@ export function AmenitiesSection() {
         </a>
       </div>
 
-      {/* Facilities Information Notice Box */}
-      <div className="bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-4 sm:p-5 mb-8 text-xs sm:text-sm text-[#4B5563] leading-relaxed flex items-start gap-3">
-        <Info className="w-4 h-4 text-[#B8934E] shrink-0 mt-0.5" />
-        <p className="m-0">
-          The facilities shown are based on publicly available property information and are provided for general reference. Access, operating hours, availability, eligibility and additional charges may change. Please confirm current details directly with The Ananta Udaipur.
-        </p>
-      </div>
-
       {/* Grid of 8 Amenity Dossier Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
         {amenitiesList.map((item, idx) => {
@@ -155,6 +147,14 @@ export function AmenitiesSection() {
             </div>
           );
         })}
+      </div>
+
+      {/* Facilities Information Notice Box */}
+      <div className="bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-4 sm:p-5 mt-8 text-xs sm:text-sm text-[#4B5563] leading-relaxed flex items-start gap-3">
+        <Info className="w-4 h-4 text-[#B8934E] shrink-0 mt-0.5" />
+        <p className="m-0">
+          The facilities shown are based on publicly available property information and are provided for general reference. Access, operating hours, availability, eligibility and additional charges may change. Please confirm current details directly with The Ananta Udaipur.
+        </p>
       </div>
     </section>
   );

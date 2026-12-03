@@ -21,16 +21,13 @@ export function HeroText() {
         </h1>
         <div className="lg:text-right lg:max-w-xs">
           <p className="text-xs sm:text-sm uppercase tracking-[0.2em] text-[#71717A] font-medium">
-            Independent Property Information
-          </p>
-          <p className="text-xs text-[#8F6E2E] font-medium mt-1">
-            Kodiyat Road, Bujhda, Udaipur, Rajasthan, India
+            Property Information & Details
           </p>
         </div>
       </div>
 
       {/* Hero Independence Notice Block */}
-      <div className="bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-4 sm:p-5 mb-6 text-xs sm:text-sm text-[#4B5563] leading-relaxed">
+      <div className="hidden md:block bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-4 sm:p-5 mb-6 text-xs sm:text-sm text-[#4B5563] leading-relaxed">
         <div className="font-serif font-bold text-sm sm:text-base text-[#111827] mb-1.5">
           Independent Property Information Guide
         </div>
@@ -52,7 +49,7 @@ export function HeroText() {
 
       {/* Narrative Subtitle Description */}
       <p className="text-sm sm:text-base md:text-lg text-[#52525B] max-w-3xl leading-relaxed mb-8 font-light">
-        Review independent information about accommodation categories, facilities, dining and nearby attractions at The Ananta Udaipur, situated against the scenic backdrop of the Aravalli range.
+        Independent guide to rooms, facilities, dining and nearby attractions.
       </p>
 
       {/* Architectural Category Index */}

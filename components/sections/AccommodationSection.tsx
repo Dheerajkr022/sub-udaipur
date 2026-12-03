@@ -27,7 +27,7 @@ export const accommodations = [
       "/ananta-photos/Udaipur/Luxury Cottage/Luxury_Villa_Bed_Room_(Photo-2).webp",
       "/ananta-photos/Udaipur/Luxury Cottage/Ananta_Udaipur_Fotowalah-36_ucdcjn.webp",
     ],
-    features: "650 sq.ft • Signature open-to-sky shower • Private balcony",
+    features: "Signature open-to-sky shower • Private balcony",
     view: "Mountain view",
     viewIcon: "mountain",
     floor: "Hillside Cottage",
@@ -41,7 +41,7 @@ export const accommodations = [
       "/ananta-photos/Udaipur/Premium Wooden Cottage with Bathtub/Room_9_1cb899d2.webp",
       "/ananta-photos/Udaipur/Premium Wooden Cottage with Bathtub/Washroom_with_bathtub_9_2de0a58b.webp",
     ],
-    features: "520 sq.ft • 12 Cottages • Deep soaking bathtub • Vaulted timber architecture",
+    features: "12 Cottages • Deep soaking bathtub • Vaulted timber architecture",
     view: "Hillside greenery",
     viewIcon: "leaf",
     floor: "Wooden Chalet",
@@ -54,7 +54,7 @@ export const accommodations = [
       "/ananta-photos/Udaipur/Premium Wooden Cottage with Bathtub/Room_9_1cb899d2.webp",
       "/ananta-photos/Udaipur/Premium Wooden Cottage with Bathtub/Room1_9_51c23ea1.webp",
     ],
-    features: "455 sq.ft • Nature-facing cottage with timber interiors and private sit-out",
+    features: "Nature-facing cottage with timber interiors and private sit-out",
     view: "Forest foliage",
     viewIcon: "leaf",
     floor: "Jungle Chalet",
@@ -68,7 +68,7 @@ export const accommodations = [
       "/ananta-photos/Udaipur/Executive Suites/Executive_suite4_qolqtm.jpg",
       "/ananta-photos/Udaipur/Executive Suites/Executive_suite2_gqmguo.jpg",
     ],
-    features: "1,080 sq.ft • Independent living salon • Open-air cubicle shower",
+    features: "Independent living salon • Open-air cubicle shower",
     view: "Aravalli Hills",
     viewIcon: "mountain",
     floor: "Private Balcony",
@@ -82,7 +82,7 @@ export const accommodations = [
       "/ananta-photos/Udaipur/Grand Suites/Grand_Suite_Bedroom_(Photo-2)_2.jpg",
       "/ananta-photos/Udaipur/Grand Suites/Grand_Suite_Living_Room_ijapym.webp",
     ],
-    features: "1,500 sq.ft • 2 Separate bedrooms • Expansive central living room",
+    features: "2 Separate bedrooms • Expansive central living room",
     view: "Valley & grounds",
     viewIcon: "mountain",
     floor: "Dual Balconies",
@@ -96,7 +96,7 @@ export const accommodations = [
       "/ananta-photos/Udaipur/Presidential Villa/Presidential_suite_bedroom_at_ananta_udaipur_suites_in_Udaipur_1_rclkoa_nkzn4b.jpg",
       "/ananta-photos/Udaipur/Presidential Villa/DSC00327-Enhanced-NR_doced6.jpg",
     ],
-    features: "4,500 sq.ft • Private swimming pool • 3 Bedrooms & sun deck",
+    features: "Private swimming pool • 3 Bedrooms & sun deck",
     view: "360° Mountain",
     viewIcon: "waves",
     floor: "Private Villa",
@@ -110,7 +110,7 @@ export const accommodations = [
       "/ananta-photos/Udaipur/Ananta Villa/Ananta_Udaipur_Sep22_Day_03_Golf_Suite_0345-HDR_dngzyn.jpg",
       "/ananta-photos/Udaipur/Ananta Villa/C589_2022_304F_naeeed.jpg",
     ],
-    features: "4,500 sq.ft • Private swimming pool • 3 Bedrooms & landscaped grounds",
+    features: "Private swimming pool • 3 Bedrooms & landscaped grounds",
     view: "Aravalli Ridge",
     viewIcon: "waves",
     floor: "Private Estate",
@@ -124,7 +124,7 @@ export const accommodations = [
       "/ananta-photos/Udaipur/Chairman Villa/Ananta_Udaipur_Sep22_Day_03_Golf_Suite_0315-HDR-Edit_hi2yh2.jpg",
       "/ananta-photos/Udaipur/Chairman Villa/Ananta_Udaipur_Fotowalah-36_ucdcjn.webp",
     ],
-    features: "4,500 sq.ft • Up to 10 guests • Private swimming pool • Luxury suites",
+    features: "Up to 10 guests • Private swimming pool • Luxury suites",
     view: "Valley Horizon",
     viewIcon: "mountain",
     floor: "Private Estate",
@@ -216,9 +216,8 @@ function PropertyCard({ acc }: { acc: (typeof accommodations)[number] }) {
                   className="p-1 cursor-pointer"
                 >
                   <span
-                    className={`block transition-all duration-300 rounded-full ${
-                      i === currentImg ? "w-3 h-1 bg-[#D4AF67]" : "w-1 h-1 bg-white/60 hover:bg-white"
-                    }`}
+                    className={`block transition-all duration-300 rounded-full ${i === currentImg ? "w-3 h-1 bg-[#D4AF67]" : "w-1 h-1 bg-white/60 hover:bg-white"
+                      }`}
                   />
                 </button>
               ))}
@@ -328,7 +327,7 @@ export function AccommodationSection() {
             Residences, <span className="text-[#B8934E] italic font-serif font-normal">Cottages & Villas</span>
           </h2>
           <p className="text-sm sm:text-base text-[#52525B] leading-relaxed mt-2.5 max-w-2xl font-light">
-            Explore verified room categories at The Ananta Udaipur, from hillside timber chalets to expansive private pool estates.
+            Explore room categories at The Ananta Udaipur, from hillside timber chalets to expansive private pool estates.
           </p>
         </div>
 
@@ -345,11 +344,10 @@ export function AccommodationSection() {
             <button
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
-              className={`px-3 py-1.5 text-xs font-mono uppercase tracking-wider rounded-xs transition-all cursor-pointer ${
-                activeTab === tab.id
-                  ? "bg-[#0D2E24] text-white font-semibold"
-                  : "text-[#71717A] hover:text-[#111827] hover:bg-[#FAF8F5]"
-              }`}
+              className={`px-3 py-1.5 text-xs font-mono uppercase tracking-wider rounded-xs transition-all cursor-pointer ${activeTab === tab.id
+                ? "bg-[#0D2E24] text-white font-semibold"
+                : "text-[#71717A] hover:text-[#111827] hover:bg-[#FAF8F5]"
+                }`}
             >
               {tab.label}
             </button>
@@ -357,30 +355,21 @@ export function AccommodationSection() {
         </div>
       </div>
 
-      {/* Information Notice Bar */}
-      <div className="bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-3.5 sm:p-4 mb-8 text-xs text-[#52525B] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-        <div className="flex items-start sm:items-center gap-2">
-          <Info className="w-4 h-4 text-[#B8934E] shrink-0 mt-0.5 sm:mt-0" />
-          <span>
-            Room categories, dimensions and features are based on publicly available information and are for reference only. Current availability, rates and inclusions must be confirmed directly with The Ananta Udaipur. (Last reviewed: November 2026).
-          </span>
-        </div>
-        <a
-          href="https://www.anantahotels.com/ananta-hotels-udaipur/rooms.html"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-[#8F6E2E] hover:underline font-semibold shrink-0 inline-flex items-center gap-1 text-[11px]"
-        >
-          <span>Official Room Page</span>
-          <ExternalLink className="w-3 h-3" />
-        </a>
-      </div>
-
       {/* Grid of Accommodation Cards */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
         {filteredAccommodations.map((acc, idx) => (
           <PropertyCard key={idx} acc={acc} />
         ))}
+      </div>
+
+      {/* Information Notice Bar */}
+      <div className="bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-3.5 sm:p-4 mt-8 text-xs text-[#52525B] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div className="flex items-start sm:items-center gap-2">
+          <Info className="w-4 h-4 text-[#B8934E] shrink-0 mt-0.5 sm:mt-0" />
+          <span>
+            Room categories, dimensions and features are based on publicly available information and are for reference only. Current availability, rates and inclusions must be confirmed directly with The Ananta Udaipur.
+          </span>
+        </div>
       </div>
     </section>
   );
