@@ -37,7 +37,7 @@ export function Footer() {
               </Link>
 
               <p className="text-xs text-[#E8E2D8]/70 leading-relaxed mt-4 max-w-sm font-light">
-                An independent travel information and enquiry service offering general property information, accommodation overviews, facilities guidance and local attractions for The Ananta Udaipur and Rajasthan’s lake city.
+                An independent travel information and enquiry service offering general property information, accommodation overviews, facilities guidance and local attractions for hillside resort stays and Rajasthan’s lake city.
               </p>
 
               <div className="mt-4">
@@ -102,7 +102,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="text-[#D4AF67] hover:underline flex items-center gap-1.5"
                 >
-                  <span>Visit The Ananta Udaipur official website</span>
+                  <span>Visit the official property website</span>
                   <ExternalLink className="w-3 h-3" />
                 </a>
               </li>
@@ -156,7 +156,7 @@ export function Footer() {
         <div className="pt-6 flex flex-col md:flex-row justify-between items-center gap-3 text-[11px] text-[#E8E2D8]/60">
           <p>© {currentYear} Nothing Like Travel LLP. All Rights Reserved.</p>
           <p className="text-center md:text-right">
-            Independent property information website. We are not the owner, operator or official representative of The Ananta Udaipur.
+            Independent property information website. We are not the owner, operator or official representative of the property.
           </p>
         </div>
       </div>

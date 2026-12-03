@@ -9,7 +9,7 @@ export function CtaBanner() {
       <div className="relative rounded-xs overflow-hidden p-8 sm:p-14 md:p-16 bg-[#0D2E24] text-white border border-[#185241] shadow-lg">
         {/* Subtle Watermark Monogram */}
         <div className="absolute right-6 -bottom-8 text-8xl md:text-9xl font-serif font-black text-white/[0.03] select-none pointer-events-none">
-          ANANTA
+          UDAIPUR
         </div>
 
         <div className="relative z-10 max-w-3xl text-left">

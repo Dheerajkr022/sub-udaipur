@@ -154,7 +154,7 @@ export function ExperiencesSection() {
           <span className="text-xs text-[#71717A] font-mono ml-2">(Independent Regional Destinations)</span>
         </div>
         <p className="text-xs text-[#71717A] mb-4">
-          Note: These attractions are external regional destinations in Udaipur and are not operated or hosted by The Ananta Udaipur.
+          Note: These attractions are external regional destinations in Udaipur and are not operated or hosted by the property.
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">

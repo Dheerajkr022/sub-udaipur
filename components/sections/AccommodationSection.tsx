@@ -367,7 +367,7 @@ export function AccommodationSection() {
         <div className="flex items-start sm:items-center gap-2">
           <Info className="w-4 h-4 text-[#B8934E] shrink-0 mt-0.5 sm:mt-0" />
           <span>
-            Room categories, dimensions and features are based on publicly available information and are for reference only. Current availability, rates and inclusions must be confirmed directly with The Ananta Udaipur.
+            Room categories, dimensions and features are based on publicly available information and are for reference only. Current availability, rates and inclusions must be confirmed directly with the property.
           </span>
         </div>
       </div>

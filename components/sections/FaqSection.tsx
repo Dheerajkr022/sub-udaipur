@@ -6,15 +6,15 @@ import { Landmark, HelpCircle, FileText, ExternalLink, Calendar, ChevronDown } f
 const faqs = [
   {
     icon: Landmark,
-    question: "Is this the official website of The Ananta Udaipur?",
+    question: "Is this the official website of the property?",
     answer:
-      "No. This is an independent information page operated by Udaipur Gateway / Nothing Like Travel LLP. It is not owned, operated, sponsored or endorsed by The Ananta Udaipur.",
+      "No. This is an independent information page operated by Udaipur Gateway / Nothing Like Travel LLP. It is not owned, operated, sponsored or endorsed by the property.",
   },
   {
     icon: HelpCircle,
     question: "Can Udaipur Gateway check current room availability or rates?",
     answer:
-      "No. We do not access live room inventory or provide live property quotes. Please contact The Ananta Udaipur directly for current information.",
+      "No. We do not access live room inventory or provide live property quotes. Please contact the property directly for current information.",
   },
   {
     icon: FileText,
@@ -26,7 +26,7 @@ const faqs = [
     icon: ExternalLink,
     question: "How can I make a reservation?",
     answer:
-      "Contact The Ananta Udaipur through its official website or official contact channels.",
+      "Contact the property through its official website or official contact channels.",
   },
   {
     icon: Calendar,

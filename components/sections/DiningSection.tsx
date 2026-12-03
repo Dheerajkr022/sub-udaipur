@@ -67,7 +67,7 @@ export function DiningSection() {
             Dining <span className="text-[#B8934E] italic font-serif font-normal">Information</span>
           </h2>
           <p className="text-sm sm:text-base text-[#52525B] leading-relaxed mt-2.5 max-w-xl font-light">
-            Overview of confirmed restaurants, dining venues and bars at The Ananta Udaipur.
+            Overview of confirmed restaurants, dining venues and bars at the resort.
           </p>
         </div>
 
@@ -149,7 +149,7 @@ export function DiningSection() {
       <div className="bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-4 sm:p-5 mt-8 text-xs sm:text-sm text-[#4B5563] leading-relaxed flex items-start gap-3">
         <Info className="w-4 h-4 text-[#B8934E] shrink-0 mt-0.5" />
         <p className="m-0">
-          The property&apos;s dining outlets and food and beverage services may change. Names, operating hours, menus, access and charges should be confirmed directly with The Ananta Udaipur before visiting.
+          The property&apos;s dining outlets and food and beverage services may change. Names, operating hours, menus, access and charges should be confirmed directly with the property before visiting.
         </p>
       </div>
     </section>

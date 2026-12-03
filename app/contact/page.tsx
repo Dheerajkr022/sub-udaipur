@@ -7,11 +7,11 @@ import { Phone, Mail, MapPin } from "lucide-react";
 export const metadata: Metadata = {
   title: "Contact Us | Udaipur Gateway",
   description:
-    "Contact Udaipur Gateway for general property information and enquiry assistance regarding The Ananta Udaipur.",
+    "Contact Udaipur Gateway for general property information and enquiry assistance regarding the property.",
   openGraph: {
     title: "Contact Us | Udaipur Gateway",
     description:
-      "Contact Udaipur Gateway for general property information and enquiry assistance regarding The Ananta Udaipur.",
+      "Contact Udaipur Gateway for general property information and enquiry assistance regarding the property.",
   },
 };
 
@@ -27,7 +27,7 @@ export default function ContactPage() {
           </h2>
           <div className="bg-[#FAF8F5] border border-[#E8E2D8] p-5 rounded-xs mb-8 text-[#4B5563] text-sm leading-relaxed">
             <p>
-              Have a question about the general property information on this page? Contact Udaipur Gateway. We are an independent information website and cannot check live room availability, provide official hotel rates or make reservations. For bookings and current property details, please contact The Ananta Udaipur through its official channels.
+              Have a question about the general property information on this page? Contact Udaipur Gateway. We are an independent information website and cannot check live room availability, provide official hotel rates or make reservations. For bookings and current property details, please contact the property through its official channels.
             </p>
           </div>
 

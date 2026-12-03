@@ -153,7 +153,7 @@ export function AmenitiesSection() {
       <div className="bg-[#FAF8F5] border border-[#E8E2D8] rounded-xs p-4 sm:p-5 mt-8 text-xs sm:text-sm text-[#4B5563] leading-relaxed flex items-start gap-3">
         <Info className="w-4 h-4 text-[#B8934E] shrink-0 mt-0.5" />
         <p className="m-0">
-          The facilities shown are based on publicly available property information and are provided for general reference. Access, operating hours, availability, eligibility and additional charges may change. Please confirm current details directly with The Ananta Udaipur.
+          The facilities shown are based on publicly available property information and are provided for general reference. Access, operating hours, availability, eligibility and additional charges may change. Please confirm current details directly with the property.
         </p>
       </div>
     </section>

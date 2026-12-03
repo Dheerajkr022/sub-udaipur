@@ -32,7 +32,7 @@ export function HeroText() {
           Independent Property Information Guide
         </div>
         <p className="mb-2">
-          This page is published by Udaipur Gateway, operated by Nothing Like Travel LLP. We are an independent information website and are not owned, operated, sponsored, authorised or endorsed by The Ananta Udaipur or its owner/operator. We do not check live room availability, provide live rates, take bookings, confirm reservations or collect accommodation payments. For current availability, rates, reservations, cancellations and official property services, contact The Ananta Udaipur directly through its official website or contact channels.
+          This page is published by Udaipur Gateway, operated by Nothing Like Travel LLP. We are an independent information website and are not owned, operated, sponsored, authorised or endorsed by the property or its owner/operator. We do not check live room availability, provide live rates, take bookings, confirm reservations or collect accommodation payments. For current availability, rates, reservations, cancellations and official property services, contact the property directly through its official website or contact channels.
         </p>
         <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[#E8E2D8]/80 text-[11px] text-[#71717A]">
           <span>Property names and trademarks belong to their respective owners.</span>
@@ -42,7 +42,7 @@ export function HeroText() {
             rel="noopener noreferrer"
             className="text-[#8F6E2E] hover:text-[#0D2E24] font-medium underline inline-flex items-center gap-1"
           >
-            Visit The Ananta Udaipur official website <ExternalLink className="w-3 h-3" />
+            Visit the official property website <ExternalLink className="w-3 h-3" />
           </a>
         </div>
       </div>

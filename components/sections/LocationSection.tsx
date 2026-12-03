@@ -85,7 +85,7 @@ export function LocationSection() {
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="The Ananta Udaipur Location Map"
+              title="Property Location Map"
               className="w-full h-full grayscale-[25%] contrast-[1.05]"
             />
           </div>
@@ -97,7 +97,7 @@ export function LocationSection() {
               </div>
               <div>
                 <h4 className="font-serif font-bold text-sm sm:text-base text-[#111827]">
-                  The Ananta Udaipur
+                  Hillside Resort Location, Udaipur
                 </h4>
                 <p className="text-xs text-[#52525B] mt-1 leading-relaxed">
                   Kodiyat Road, Bujhda, Udaipur, Rajasthan, India

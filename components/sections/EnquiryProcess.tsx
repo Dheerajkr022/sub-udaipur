@@ -23,7 +23,7 @@ const processSteps = [
     number: "03",
     icon: ExternalLink,
     title: "Contact the Property Directly for Current Details",
-    description: "For live availability, rates, reservations, payment, cancellation terms and property services, use The Ananta Udaipur's official website or official contact details.",
+    description: "For live availability, rates, reservations, payment, cancellation terms and property services, use the property's official website or official contact details.",
     image: "/ananta-photos-2/Udaipur/Ananta_Udaipur_Sep22_Day_03_Golf_Suite_0249-HDR_rudspd.webp",
   },
 ];

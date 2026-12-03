@@ -5,7 +5,6 @@ import Image from "next/image";
 import {
   ChevronLeft,
   ChevronRight,
-  HelpCircle,
 } from "lucide-react";
 
 const galleryImages = [
@@ -22,7 +21,7 @@ const galleryImages = [
 const sliderImages = [
   {
     url: "/ananta-photos-2/Udaipur/Ananta_Udaipur_Sep22_Day_03_Golf_Suite_0165-HDR_w5re8z.webp",
-    caption: "The Ananta Panoramic Hillside Sanctuary",
+    caption: "Panoramic Hillside Sanctuary",
     tag: "Resort Grounds",
   },
   {
@@ -47,7 +46,7 @@ const sliderImages = [
   },
   {
     url: "/ananta-photos/Udaipur/Ananta Villa/Ananta_Udaipur_Sep22_Day_03_Golf_Suite_0315-HDR-Edit_hi2yh2.jpg",
-    caption: "Ananta Villa Private Residence & Pool Deck",
+    caption: "Signature Villa Private Residence & Pool Deck",
     tag: "Estate Villa",
   },
   {
@@ -164,21 +163,6 @@ export function HeroSection() {
               <span className="text-sm font-serif font-medium">Presidential Pool Villas</span>
             </div>
           </div>
-        </div>
-      </div>
-
-      {/* Informational Action Strip */}
-      <div className="mt-3.5 bg-white border border-[#E8E2D8] rounded-xs p-3.5 sm:p-4 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-xs">
-        <div className="flex items-center gap-2.5 text-xs text-[#52525B]">
-        </div>
-        <div className="flex items-center gap-3 w-full sm:w-auto">
-          <a
-            href="#enquiry"
-            className="flex-1 sm:flex-initial px-4 py-2 bg-[#0D2E24] hover:bg-[#185241] text-white text-xs font-semibold uppercase tracking-wider rounded-xs text-center transition-colors flex items-center justify-center gap-1.5"
-          >
-            <HelpCircle className="w-3.5 h-3.5 text-[#D4AF67]" />
-            <span>Ask a Question</span>
-          </a>
         </div>
       </div>
     </section>

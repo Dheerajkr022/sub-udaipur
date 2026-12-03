@@ -43,10 +43,6 @@ export function Header() {
         <div className="container mx-auto flex items-center justify-between">
           <div className="flex items-center gap-3">
             <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#B8934E]" />
-            <span className="font-medium text-[#D4AF67] tracking-widest font-mono text-[11px]">
-              The Ananta Udaipur
-            </span>
-            <span className="text-[#E8E2D8]/40">•</span>
             <span className="text-[#D4AF67] text-[11px] font-medium tracking-normal normal-case">
               INDEPENDENT PROPERTY INFORMATION &nbsp;|&nbsp; GENERAL ENQUIRIES ONLY &nbsp;|&nbsp; NO BOOKINGS OR PAYMENTS ON THIS WEBSITE
             </span>
@@ -63,7 +59,7 @@ export function Header() {
             </a>
             <span className="text-[#E8E2D8]/30">|</span>
             <a
-              href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi!%20I%20have%20a%20question%20about%20the%20general%20property%20information%20for%20The%20Ananta%20Udaipur%20displayed%20on%20Udaipur%20Gateway.`}
+              href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi!%20I%20have%20a%20question%20about%20the%20general%20property%20information%20displayed%20on%20Udaipur%20Gateway.`}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 text-[#D4AF67] hover:text-white transition-colors font-medium text-xs normal-case tracking-normal"
@@ -118,7 +114,7 @@ export function Header() {
             </div>
 
             <a
-              href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi!%20I%20have%20a%20question%20about%20the%20general%20property%20information%20for%20The%20Ananta%20Udaipur%20displayed%20on%20Udaipur%20Gateway.`}
+              href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi!%20I%20have%20a%20question%20about%20the%20general%20property%20information%20displayed%20on%20Udaipur%20Gateway.`}
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2.5 rounded-xs border border-[#25D366]/40 hover:border-[#25D366] bg-[#25D366]/5 hover:bg-[#25D366]/10 text-[#15803D] text-xs font-semibold uppercase tracking-wider flex items-center gap-2 transition-all shadow-xs"
@@ -172,7 +168,7 @@ export function Header() {
               </a>
 
               <a
-                href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi!%20I%20have%20a%20question%20about%20the%20general%20property%20information%20for%20The%20Ananta%20Udaipur%20displayed%20on%20Udaipur%20Gateway.`}
+                href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi!%20I%20have%20a%20question%20about%20the%20general%20property%20information%20displayed%20on%20Udaipur%20Gateway.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-2.5 rounded-xs bg-[#25D366] text-white text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2"

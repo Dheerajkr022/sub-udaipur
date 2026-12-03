@@ -15,17 +15,16 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://ananta.udaipurgateway.com"),
   title: {
-    default: "The Ananta Udaipur: Independent Property Information | Udaipur Gateway",
+    default: "Independent Property Information | Udaipur Gateway",
     template: "%s | Udaipur Gateway",
   },
   description:
-    "Explore independent information about accommodation categories, facilities, dining and nearby attractions at The Ananta Udaipur. For current rates, availability and reservations, contact the property directly.",
+    "Explore independent information about accommodation categories, facilities, dining and nearby attractions in Udaipur. For current rates, availability and reservations, contact the property directly.",
   keywords: [
-    "The Ananta Udaipur",
     "Udaipur Gateway",
     "Udaipur resort information",
-    "Ananta Udaipur villas",
-    "Ananta cottages",
+    "Udaipur villas",
+    "Udaipur cottages",
     "Udaipur property guide",
     "Nothing Like Travel LLP",
   ],
@@ -33,9 +32,9 @@ export const metadata: Metadata = {
   creator: "Nothing Like Travel LLP",
   publisher: "Nothing Like Travel LLP",
   openGraph: {
-    title: "The Ananta Udaipur: Independent Property Information | Udaipur Gateway",
+    title: "Independent Property Information | Udaipur Gateway",
     description:
-      "Explore independent information about accommodation categories, facilities, dining and nearby attractions at The Ananta Udaipur. For current rates, availability and reservations, contact the property directly.",
+      "Explore independent information about accommodation categories, facilities, dining and nearby attractions in Udaipur. For current rates, availability and reservations, contact the property directly.",
     url: "https://ananta.udaipurgateway.com",
     siteName: "Udaipur Gateway",
     locale: "en_IN",
@@ -43,9 +42,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Ananta Udaipur: Independent Property Information | Udaipur Gateway",
+    title: "Independent Property Information | Udaipur Gateway",
     description:
-      "Explore independent information about accommodation categories, facilities, dining and nearby attractions at The Ananta Udaipur. For current rates, availability and reservations, contact the property directly.",
+      "Explore independent information about accommodation categories, facilities, dining and nearby attractions in Udaipur. For current rates, availability and reservations, contact the property directly.",
   },
   robots: {
     index: true,
@@ -88,7 +87,7 @@ export default function RootLayout({
         "@id": "https://ananta.udaipurgateway.com/#website",
         url: "https://ananta.udaipurgateway.com",
         name: "Udaipur Gateway",
-        description: "Independent property information and general enquiries for The Ananta Udaipur.",
+        description: "Independent property information and general enquiries for Udaipur hillside resort stays.",
         publisher: {
           "@id": "https://ananta.udaipurgateway.com/#organization",
         },
@@ -97,13 +96,13 @@ export default function RootLayout({
         "@type": "WebPage",
         "@id": "https://ananta.udaipurgateway.com/#webpage",
         url: "https://ananta.udaipurgateway.com",
-        name: "The Ananta Udaipur: Independent Property Information | Udaipur Gateway",
+        name: "Independent Property Information | Udaipur Gateway",
         isPartOf: {
           "@id": "https://ananta.udaipurgateway.com/#website",
         },
         about: {
           "@type": "Thing",
-          name: "The Ananta Udaipur",
+          name: "Udaipur Hillside Resort Property",
           description: "Hillside resort destination located in the Udaipur region of Rajasthan.",
         },
       },
