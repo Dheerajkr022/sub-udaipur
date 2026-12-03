@@ -170,8 +170,6 @@ export function HeroSection() {
       {/* Informational Action Strip */}
       <div className="mt-3.5 bg-white border border-[#E8E2D8] rounded-xs p-3.5 sm:p-4 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-xs">
         <div className="flex items-center gap-2.5 text-xs text-[#52525B]">
-          <span className="w-2 h-2 rounded-full bg-[#B8934E]" />
-          <span>Independent Property Information • General Enquiries Only</span>
         </div>
         <div className="flex items-center gap-3 w-full sm:w-auto">
           <a
