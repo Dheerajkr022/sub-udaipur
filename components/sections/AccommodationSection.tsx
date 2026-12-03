@@ -30,7 +30,6 @@ export const accommodations = [
     features: "650 sq.ft • Signature open-to-sky shower • Private balcony",
     view: "Mountain view",
     viewIcon: "mountain",
-    guests: "Verified: 650 sq.ft",
     floor: "Hillside Cottage",
   },
   {
@@ -45,7 +44,6 @@ export const accommodations = [
     features: "520 sq.ft • 12 Cottages • Deep soaking bathtub • Vaulted timber architecture",
     view: "Hillside greenery",
     viewIcon: "leaf",
-    guests: "Verified: 520 sq.ft",
     floor: "Wooden Chalet",
   },
   {
@@ -59,7 +57,6 @@ export const accommodations = [
     features: "455 sq.ft • Nature-facing cottage with timber interiors and private sit-out",
     view: "Forest foliage",
     viewIcon: "leaf",
-    guests: "Verified: 455 sq.ft",
     floor: "Jungle Chalet",
   },
   {
@@ -74,7 +71,6 @@ export const accommodations = [
     features: "1,080 sq.ft • Independent living salon • Open-air cubicle shower",
     view: "Aravalli Hills",
     viewIcon: "mountain",
-    guests: "Verified: 1,080 sq.ft",
     floor: "Private Balcony",
   },
   {
@@ -89,7 +85,6 @@ export const accommodations = [
     features: "1,500 sq.ft • 2 Separate bedrooms • Expansive central living room",
     view: "Valley & grounds",
     viewIcon: "mountain",
-    guests: "Verified: 1,500 sq.ft",
     floor: "Dual Balconies",
   },
   {
@@ -104,7 +99,6 @@ export const accommodations = [
     features: "4,500 sq.ft • Private swimming pool • 3 Bedrooms & sun deck",
     view: "360° Mountain",
     viewIcon: "waves",
-    guests: "Verified: 4,500 sq.ft",
     floor: "Private Villa",
   },
   {
@@ -119,7 +113,6 @@ export const accommodations = [
     features: "4,500 sq.ft • Private swimming pool • 3 Bedrooms & landscaped grounds",
     view: "Aravalli Ridge",
     viewIcon: "waves",
-    guests: "Verified: 4,500 sq.ft",
     floor: "Private Estate",
   },
   {
@@ -134,7 +127,6 @@ export const accommodations = [
     features: "4,500 sq.ft • Up to 10 guests • Private swimming pool • Luxury suites",
     view: "Valley Horizon",
     viewIcon: "mountain",
-    guests: "Up to 10 Guests",
     floor: "Private Estate",
   },
 ];
@@ -247,7 +239,6 @@ function PropertyCard({ acc }: { acc: (typeof accommodations)[number] }) {
             <span className="text-[10px] font-mono text-[#71717A] uppercase tracking-wider">
               {acc.floor}
             </span>
-            <span className="text-xs text-[#8F6E2E] font-medium font-mono">{acc.guests}</span>
           </div>
 
           <h3 className="font-serif text-lg sm:text-xl font-bold text-[#111827] group-hover:text-[#B8934E] transition-colors leading-snug">
