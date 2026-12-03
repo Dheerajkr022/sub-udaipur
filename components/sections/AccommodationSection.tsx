@@ -327,7 +327,7 @@ export function AccommodationSection() {
             Residences, <span className="text-[#B8934E] italic font-serif font-normal">Cottages & Villas</span>
           </h2>
           <p className="text-sm sm:text-base text-[#52525B] leading-relaxed mt-2.5 max-w-2xl font-light">
-            Explore room categories at The Ananta Udaipur, from hillside timber chalets to expansive private pool estates.
+            Explore room categories, from hillside timber chalets to expansive private pool estates.
           </p>
         </div>
 
