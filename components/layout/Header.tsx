@@ -72,9 +72,9 @@ export function Header() {
       </div>
 
       {/* Main Brand & Contact Bar */}
-      <header className="bg-white border-b border-[#E8E2D8] relative z-50">
-        <div className="container mx-auto px-4 lg:px-8 py-3.5 lg:py-4 flex items-center justify-between">
-          {/* Brand Monogram & Title */}
+      <header className="relative z-50 md:bg-white md:border-b md:border-[#E8E2D8]">
+        <div className="hidden md:flex container mx-auto px-4 lg:px-8 py-4 items-center justify-between">
+          {/* Brand Monogram & Title (Desktop & Tablet only) */}
           <Link
             href="/"
             className="flex items-center gap-3.5 group focus-visible:outline-none"
@@ -132,19 +132,20 @@ export function Header() {
             </a>
           </div>
 
-          {/* Mobile Menu Button */}
-          <button
-            className="md:hidden p-2 text-[#0D2E24] hover:bg-[#FAF8F5] rounded-xs focus:outline-none transition-colors border border-[#E8E2D8]"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
-          >
-            {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-          </button>
         </div>
+
+        {/* Mobile Menu Button */}
+        <button
+          className="md:hidden absolute top-4 right-4 z-50 w-9 h-9 flex items-center justify-center bg-white text-[#0D2E24] hover:bg-[#FAF8F5] rounded-xs focus:outline-none transition-colors border border-[#E8E2D8] shadow-xs"
+          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+        >
+          {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+        </button>
 
         {/* Mobile Navigation Dropdown */}
         {isMobileMenuOpen && (
-          <div className="md:hidden border-t border-[#E8E2D8] bg-[#FAF8F5] px-4 py-4 space-y-3">
+          <div className="md:hidden absolute top-14 left-4 right-4 z-50 border border-[#E8E2D8] bg-white px-4 py-4 space-y-3 rounded-xs shadow-xl">
             <nav className="flex flex-col space-y-2">
               {mobileNavLinks.map((link) => (
                 <Link

@@ -5,11 +5,11 @@ import { BedDouble, Utensils, Mountain, Compass, ExternalLink } from "lucide-rea
 
 export function HeroText() {
   return (
-    <div className="flex flex-col pt-4 sm:pt-6 pb-6 md:pb-10 relative z-10 text-left border-b border-[#E8E2D8]/60 mb-8 sm:mb-12">
+    <div className="flex flex-col pt-1 sm:pt-6 pb-6 md:pb-10 relative z-10 text-left border-b border-[#E8E2D8]/60 mb-8 sm:mb-12">
       {/* Editorial Eyebrow */}
-      <div className="flex items-center gap-3 mb-3.5">
-        <span className="w-6 sm:w-10 h-[1px] bg-[#B8934E]" />
-        <span className="text-[11px] sm:text-xs font-semibold tracking-[0.25em] text-[#B8934E] uppercase">
+      <div className="flex items-center gap-2.5 sm:gap-3 mb-3.5 pr-12 md:pr-0">
+        <span className="w-5 sm:w-10 h-[1px] bg-[#B8934E] shrink-0" />
+        <span className="text-[10px] sm:text-xs font-semibold tracking-[0.14em] sm:tracking-[0.25em] text-[#B8934E] uppercase">
           HILLSIDE DESTINATION • ARAVALLI HILLS
         </span>
       </div>
