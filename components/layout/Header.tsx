@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Image from "next/image";
@@ -35,6 +35,22 @@ export function Header() {
   const pathname = usePathname();
   const isMainPage = pathname === "/";
   const mobileNavLinks = isMainPage ? homeNavLinks : secondaryNavLinks;
+
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setIsMobileMenuOpen(false);
+    };
+    if (isMobileMenuOpen) {
+      document.addEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = "";
+    };
+  }, [isMobileMenuOpen]);
 
   return (
     <>
@@ -136,33 +152,68 @@ export function Header() {
 
         {/* Mobile Menu Button */}
         <button
-          className="md:hidden absolute top-4 right-4 z-50 w-9 h-9 flex items-center justify-center bg-white text-[#0D2E24] hover:bg-[#FAF8F5] rounded-xs focus:outline-none transition-colors border border-[#E8E2D8] shadow-xs"
-          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+          className="md:hidden absolute top-4 right-4 z-50 w-9 h-9 flex items-center justify-center bg-white text-[#0D2E24] hover:bg-[#FAF8F5] rounded-xs focus:outline-none transition-colors border border-[#E8E2D8] shadow-xs cursor-pointer"
+          onClick={() => setIsMobileMenuOpen(true)}
+          aria-label="Open navigation menu"
+          aria-expanded={isMobileMenuOpen}
         >
-          {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+          <Menu className="w-5 h-5" />
         </button>
 
-        {/* Mobile Navigation Dropdown */}
-        {isMobileMenuOpen && (
-          <div className="md:hidden absolute top-14 left-4 right-4 z-50 border border-[#E8E2D8] bg-white px-4 py-4 space-y-3 rounded-xs shadow-xl">
-            <nav className="flex flex-col space-y-2">
-              {mobileNavLinks.map((link) => (
-                <Link
-                  key={link.label}
-                  href={link.href}
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className="text-xs font-mono uppercase tracking-wider text-[#18181B] hover:text-[#B8934E] py-1.5 transition-colors"
-                >
-                  {link.label}
-                </Link>
-              ))}
-            </nav>
+        {/* Mobile Right-to-Left Sidebar Drawer */}
+        <div
+          className={`md:hidden fixed inset-0 z-50 transition-opacity duration-300 ${
+            isMobileMenuOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
+          }`}
+          aria-hidden={!isMobileMenuOpen}
+        >
+          {/* Backdrop */}
+          <div
+            className="absolute inset-0 bg-black/45 backdrop-blur-[2px]"
+            onClick={() => setIsMobileMenuOpen(false)}
+          />
 
-            <div className="pt-3 border-t border-[#E8E2D8] space-y-2">
+          {/* Slide-over Panel */}
+          <aside
+            className={`absolute top-0 right-0 bottom-0 w-72 max-w-[82vw] bg-white border-l border-[#E8E2D8] shadow-2xl flex flex-col justify-between p-5 transition-transform duration-300 ease-out ${
+              isMobileMenuOpen ? "translate-x-0" : "translate-x-full"
+            }`}
+          >
+            <div>
+              {/* Drawer Header */}
+              <div className="flex items-center justify-between pb-4 mb-4 border-b border-[#E8E2D8]">
+                <span className="font-serif font-bold text-sm tracking-[0.14em] text-[#0D2E24] uppercase">
+                  Menu
+                </span>
+                <button
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className="w-8 h-8 flex items-center justify-center rounded-xs border border-[#E8E2D8] text-[#0D2E24] hover:bg-[#FAF8F5] transition-colors cursor-pointer"
+                  aria-label="Close navigation menu"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
+
+              {/* Navigation Links */}
+              <nav className="flex flex-col divide-y divide-[#E8E2D8]/60">
+                {mobileNavLinks.map((link) => (
+                  <Link
+                    key={link.label}
+                    href={link.href}
+                    onClick={() => setIsMobileMenuOpen(false)}
+                    className="text-xs font-mono uppercase tracking-wider text-[#18181B] hover:text-[#B8934E] py-3 transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </nav>
+            </div>
+
+            {/* Bottom Actions */}
+            <div className="pt-4 border-t border-[#E8E2D8] space-y-2.5">
               <a
                 href={`tel:${PHONE_NUMBER.replace(/\s+/g, "")}`}
-                className="w-full py-2.5 rounded-xs bg-white border border-[#E8E2D8] text-[#111827] text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2"
+                className="w-full py-2.5 rounded-xs bg-[#FAF8F5] border border-[#E8E2D8] text-[#111827] text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2"
               >
                 <Phone className="w-3.5 h-3.5 text-[#B8934E]" />
                 <span>Call {PHONE_NUMBER}</span>
@@ -186,8 +237,8 @@ export function Header() {
                 <span>Ask a Question</span>
               </a>
             </div>
-          </div>
-        )}
+          </aside>
+        </div>
       </header>
     </>
   );
