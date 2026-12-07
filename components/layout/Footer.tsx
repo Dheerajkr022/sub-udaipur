@@ -185,7 +185,7 @@ export function Footer() {
 
           {/* Chat on WhatsApp Button */}
           <a
-            href="https://wa.me/916267390465?text=Hi!%20I%20have%20a%20question%20about%20the%20general%20property%20information%20displayed%20on%20Udaipur%20Gateway."
+            href="https://wa.me/916267390465"
             target="_blank"
             rel="noopener noreferrer"
             className="relative flex items-center justify-center gap-2 px-2.5 py-2 rounded-lg bg-gradient-to-b from-[#25D366] via-[#17A248] to-[#0D7531] border border-[#D4F5A6]/90 shadow-md active:scale-[0.98] transition-transform text-white"

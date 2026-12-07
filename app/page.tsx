@@ -91,7 +91,7 @@ export default function Home() {
 
       {/* Desktop Floating WhatsApp Widget */}
       <a
-        href="https://wa.me/916267390465?text=Hi!%20I%20have%20a%20question%20about%20the%20general%20property%20information%20displayed%20on%20Udaipur%20Gateway."
+        href="https://wa.me/916267390465"
         target="_blank"
         rel="noopener noreferrer"
         className="hidden lg:flex fixed bottom-6 right-6 z-50 w-13 h-13 rounded-full bg-[#0D2E24] text-[#D4AF67] border border-[#B8934E]/60 items-center justify-center shadow-xl hover:scale-105 transition-all group"
