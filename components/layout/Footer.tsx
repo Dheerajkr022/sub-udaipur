@@ -160,6 +160,58 @@ export function Footer() {
           </p>
         </div>
       </div>
+
+      {/* Fixed Mobile Bottom Call & WhatsApp Action Bar */}
+      <div className="lg:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#071B15]/95 backdrop-blur-md border-t border-[#B8934E]/40 px-2.5 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] shadow-[0_-4px_20px_rgba(0,0,0,0.35)]">
+        <div className="grid grid-cols-2 gap-2.5 max-w-lg mx-auto">
+          {/* Call Now Button */}
+          <a
+            href="tel:+916267390465"
+            className="flex items-center justify-center gap-2 px-2.5 py-2 rounded-lg bg-gradient-to-b from-[#DFB75F] via-[#C19234] to-[#8F6516] border border-[#F5E0A0]/90 shadow-md active:scale-[0.98] transition-transform text-white"
+            aria-label="Call Udaipur Gateway"
+          >
+            <span className="w-7 h-7 sm:w-8 sm:h-8 rounded-full border-[1.5px] border-white/85 flex items-center justify-center shrink-0">
+              <Phone className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-white text-white animate-phone-ring" />
+            </span>
+            <span className="min-w-0 text-left">
+              <span className="block font-bold text-[13px] sm:text-sm leading-tight tracking-tight drop-shadow-xs">
+                Call Now
+              </span>
+              <span className="block text-[9.5px] sm:text-[10px] text-white/95 font-medium leading-tight truncate">
+                General Enquiry Desk
+              </span>
+            </span>
+          </a>
+
+          {/* Chat on WhatsApp Button */}
+          <a
+            href="https://wa.me/916267390465?text=Hi!%20I%20have%20a%20question%20about%20the%20general%20property%20information%20displayed%20on%20Udaipur%20Gateway."
+            target="_blank"
+            rel="noopener noreferrer"
+            className="relative flex items-center justify-center gap-2 px-2.5 py-2 rounded-lg bg-gradient-to-b from-[#25D366] via-[#17A248] to-[#0D7531] border border-[#D4F5A6]/90 shadow-md active:scale-[0.98] transition-transform text-white"
+            aria-label="Chat on WhatsApp with Udaipur Gateway"
+          >
+            <span className="absolute -top-1.5 -left-1.5 w-4 h-4 rounded-full bg-red-600 border border-white text-[9px] font-bold text-white flex items-center justify-center shadow-xs">
+              1
+            </span>
+            <svg
+              viewBox="0 0 32 32"
+              className="w-6 h-6 sm:w-7 sm:h-7 shrink-0 fill-current text-white"
+              aria-hidden="true"
+            >
+              <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.25.588 4.445 1.706 6.382L3.1 28.996l6.783-1.78a12.74 12.74 0 0 0 6.121 1.56h.005c7.058 0 12.797-5.74 12.797-12.8 0-3.42-1.332-6.635-3.75-9.054a12.717 12.717 0 0 0-9.052-3.722zm0 23.418h-.004a10.6 10.6 0 0 1-5.405-1.48l-.388-.23-4.025 1.056 1.074-3.924-.252-.402a10.562 10.562 0 0 1-1.622-5.638c0-5.855 4.765-10.62 10.625-10.62 2.838 0 5.505 1.105 7.51 3.112a10.556 10.556 0 0 1 3.11 7.512c0 5.855-4.765 10.614-10.623 10.614zm5.825-7.954c-.319-.16-1.888-.932-2.18-1.038-.293-.107-.505-.16-.718.16-.213.319-.824 1.038-1.01 1.251-.186.213-.372.24-.691.08-.319-.16-1.348-.497-2.567-1.585-.949-.846-1.59-1.89-1.776-2.21-.186-.319-.02-.491.14-.65.144-.143.319-.372.478-.558.16-.186.213-.319.319-.532.106-.213.053-.399-.027-.558-.08-.16-.718-1.73-.984-2.368-.259-.622-.522-.538-.718-.548l-.611-.011c-.213 0-.558.08-.851.399-.293.319-1.117 1.091-1.117 2.66 0 1.569 1.143 3.085 1.303 3.298.16.213 2.25 3.436 5.45 4.817.761.329 1.356.525 1.819.672.764.243 1.46.209 2.01.127.613-.092 1.888-.771 2.154-1.516.266-.745.266-1.383.186-1.516-.08-.133-.292-.213-.611-.372z" />
+            </svg>
+            <span className="min-w-0 text-left">
+              <span className="block font-bold text-[13px] sm:text-sm leading-tight tracking-tight drop-shadow-xs truncate">
+                Chat on WhatsApp
+              </span>
+              <span className="block text-[9.5px] sm:text-[10px] text-white/95 font-medium leading-tight truncate">
+                Quick Enquiry & Assistance
+              </span>
+            </span>
+          </a>
+        </div>
+      </div>
     </footer>
   );
 }
