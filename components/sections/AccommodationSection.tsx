@@ -283,7 +283,7 @@ function PropertyCard({ acc }: { acc: (typeof accommodations)[number] }) {
             onClick={handleAskQuestion}
             className="flex-1 py-2.5 px-3 rounded-xs bg-[#0D2E24] hover:bg-[#185241] text-white text-xs font-semibold uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-1.5 cursor-pointer shadow-xs group/btn"
           >
-            <span>Ask a Question</span>
+            <span>Send Enquiry</span>
             <ArrowRight className="w-3 h-3 text-[#D4AF67] group-hover/btn:translate-x-0.5 transition-transform" />
           </button>
           <a

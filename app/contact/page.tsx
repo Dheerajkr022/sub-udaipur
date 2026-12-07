@@ -83,7 +83,7 @@ export default function ContactPage() {
 
         <div>
           <h3 className="text-xl font-bold font-serif text-[#111827] mb-6 text-center">
-            Ask a Question
+            Send Enquiry
           </h3>
           <EnquiryForm sourcePage="/contact" />
         </div>

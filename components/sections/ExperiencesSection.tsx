@@ -86,7 +86,7 @@ export function ExperiencesSection() {
           href="#enquiry"
           className="text-xs font-mono uppercase tracking-widest text-[#B8934E] hover:text-[#0D2E24] font-semibold flex items-center gap-1.5 self-start md:self-end"
         >
-          <span>Ask a Question</span>
+          <span>Send Enquiry</span>
           <span>→</span>
         </a>
       </div>

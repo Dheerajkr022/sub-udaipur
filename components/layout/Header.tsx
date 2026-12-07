@@ -143,7 +143,7 @@ export function Header() {
               href="#enquiry"
               className="px-5 py-2.5 rounded-xs bg-[#0D2E24] hover:bg-[#185241] text-white text-xs font-semibold uppercase tracking-[0.15em] transition-all duration-300 shadow-xs flex items-center gap-2 group"
             >
-              <span>Ask a Question</span>
+              <span>Send Enquiry</span>
               <ArrowUpRight className="w-3.5 h-3.5 text-[#D4AF67] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </a>
           </div>
@@ -234,7 +234,7 @@ export function Header() {
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="w-full py-2.5 rounded-xs bg-[#0D2E24] text-white text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2"
               >
-                <span>Ask a Question</span>
+                <span>Send Enquiry</span>
               </a>
             </div>
           </aside>
