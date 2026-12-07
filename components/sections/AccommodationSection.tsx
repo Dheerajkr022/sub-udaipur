@@ -154,20 +154,6 @@ function PropertyCard({ acc }: { acc: (typeof accommodations)[number] }) {
     setCurrentImg((prev) => (prev === acc.images.length - 1 ? 0 : prev + 1));
   };
 
-  const handleAskQuestion = (e: React.MouseEvent) => {
-    e.preventDefault();
-    const params = new URLSearchParams(window.location.search);
-    params.set("topic", "Room categories");
-    window.history.replaceState(null, "", `${window.location.pathname}?${params.toString()}#enquiry`);
-
-    const isDesktop = window.innerWidth >= 1024;
-    const targetId = isDesktop ? "enquiry-desktop" : "enquiry";
-    const target = document.getElementById(targetId) || document.getElementById("enquiry");
-    if (target) {
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  };
-
   return (
     <div className="bg-white border border-[#E8E2D8] hover:border-[#B8934E]/70 rounded-xs overflow-hidden flex flex-col justify-between transition-all duration-300 shadow-xs hover:shadow-md group">
       {/* Top Image Slider */}
@@ -278,14 +264,13 @@ function PropertyCard({ acc }: { acc: (typeof accommodations)[number] }) {
 
         {/* Actions Row */}
         <div className="pt-2 flex items-center gap-2">
-          <button
-            type="button"
-            onClick={handleAskQuestion}
+          <a
+            href="tel:+916267390465"
             className="flex-1 py-2.5 px-3 rounded-xs bg-[#0D2E24] hover:bg-[#185241] text-white text-xs font-semibold uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-1.5 cursor-pointer shadow-xs group/btn"
           >
             <span>Send Enquiry</span>
             <ArrowRight className="w-3 h-3 text-[#D4AF67] group-hover/btn:translate-x-0.5 transition-transform" />
-          </button>
+          </a>
           <a
             href="tel:+916267390465"
             className="py-2.5 px-3 rounded-xs border border-[#B8934E] bg-[#FAF8F5] hover:bg-[#B8934E] text-[#8F6E2E] hover:text-white transition-colors flex items-center justify-center text-xs font-semibold"

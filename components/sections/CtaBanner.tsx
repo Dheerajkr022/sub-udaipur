@@ -36,7 +36,7 @@ export function CtaBanner() {
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 mt-8 pt-2">
             {/* Send Enquiry Button */}
             <a
-              href="#enquiry"
+              href="tel:+916267390465"
               className="px-7 py-3.5 sm:py-4 rounded-xs bg-[#B8934E] hover:bg-[#917032] text-white font-medium text-xs sm:text-sm uppercase tracking-[0.15em] flex items-center justify-center gap-2.5 shadow-sm transition-all cursor-pointer group"
             >
               <Mail className="w-4 h-4 text-white" />
